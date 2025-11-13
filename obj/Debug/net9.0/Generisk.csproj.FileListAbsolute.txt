@@ -1,0 +1,14 @@
+C:\Users\alian\Generisk\bin\Debug\net9.0\Generisk.exe
+C:\Users\alian\Generisk\bin\Debug\net9.0\Generisk.deps.json
+C:\Users\alian\Generisk\bin\Debug\net9.0\Generisk.runtimeconfig.json
+C:\Users\alian\Generisk\bin\Debug\net9.0\Generisk.dll
+C:\Users\alian\Generisk\bin\Debug\net9.0\Generisk.pdb
+C:\Users\alian\Generisk\obj\Debug\net9.0\Generisk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alian\Generisk\obj\Debug\net9.0\Generisk.AssemblyInfoInputs.cache
+C:\Users\alian\Generisk\obj\Debug\net9.0\Generisk.AssemblyInfo.cs
+C:\Users\alian\Generisk\obj\Debug\net9.0\Generisk.csproj.CoreCompileInputs.cache
+C:\Users\alian\Generisk\obj\Debug\net9.0\Generisk.dll
+C:\Users\alian\Generisk\obj\Debug\net9.0\refint\Generisk.dll
+C:\Users\alian\Generisk\obj\Debug\net9.0\Generisk.pdb
+C:\Users\alian\Generisk\obj\Debug\net9.0\Generisk.genruntimeconfig.cache
+C:\Users\alian\Generisk\obj\Debug\net9.0\ref\Generisk.dll
